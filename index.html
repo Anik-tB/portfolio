@@ -1,763 +1,325 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Md Abu Sayum Anik | Full Stack & Mobile Developer</title>
-  <meta name="description"
-    content="Portfolio of Md Abu Sayum Anik - Software Engineer, Full Stack and Mobile Developer building reliable, scalable digital products.">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link
-    href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&family=Inter:wght@400;500;600;700&display=swap"
-    rel="stylesheet">
-  <meta name="theme-color" content="#0a0b0d">
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Md Abu Sayum Anik, software engineer</title>
+  <meta name="description" content="Md Abu Sayum Anik is a software engineer in Dhaka who builds full-stack and mobile products and fixes bugs in open source tools.">
+  <meta name="theme-color" content="#e9eaec">
+  <link rel="canonical" href="https://portfolio-seven-pi-ds92cfkdh6.vercel.app/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Md Abu Sayum Anik, software engineer">
+  <meta property="og:description" content="Full-stack and mobile products, and bug fixes in open source tools.">
+  <meta property="og:url" content="https://portfolio-seven-pi-ds92cfkdh6.vercel.app/">
+  <meta property="og:image" content="https://portfolio-seven-pi-ds92cfkdh6.vercel.app/img/share.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="img/icon.svg" type="image/svg+xml">
+  <link rel="preload" href="fonts/geist-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
 </head>
-
 <body>
-  <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
-  <div class="site-backdrop" aria-hidden="true"></div>
-
-  <header class="site-header">
-    <nav class="navbar" aria-label="Primary">
-      <a href="#home" class="brand" aria-label="Anik portfolio home">
-        <span class="brand-mark">A</span>
-        <span class="brand-copy">
-          <strong>Anik</strong>
-          <small>Software Engineer</small>
-        </span>
-      </a>
-
-      <ul class="nav-links" id="primary-navigation">
-        <li><a href="#home" class="active">Home</a></li>
-        <li><a href="#about">About</a></li>
-        <li><a href="#education">Education</a></li>
-        <li><a href="#skills">Skills</a></li>
-        <li><a href="#achievements">Achievements</a></li>
-        <li><a href="#projects">Projects</a></li>
-        <li><a href="#contact">Contact</a></li>
-      </ul>
-
-      <div class="nav-actions">
-        <a href="cv.html?download=1" class="nav-cv" target="_blank" rel="noreferrer">
-          <i class="fa-solid fa-file-arrow-down" aria-hidden="true"></i>
-          CV
-        </a>
-        <a href="#contact" class="nav-cta">Hire Me</a>
-      </div>
-
-      <button class="hamburger" type="button" aria-controls="primary-navigation" aria-expanded="false"
-        aria-label="Open navigation menu">
-        <span class="line1"></span>
-        <span class="line2"></span>
-        <span class="line3"></span>
-      </button>
-    </nav>
+  <a class="skip" href="#main">Skip to content</a>
+  <header>
+    <div class="wrap">
+      <a class="brand" href="#main">Md Abu Sayum Anik</a>
+      <button class="menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+      <nav id="nav" aria-label="Main">
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#open-source">Open source</a>
+        <a href="#awards">Awards</a>
+        <a href="#about">About</a>
+        <a class="button" href="#contact">Contact</a>
+      </nav>
+    </div>
   </header>
 
-  <main>
-    <section id="home" class="hero">
-      <div class="hero-copy reveal">
-        <div class="hero-kicker">
-          <p class="eyebrow">Open to internships and software roles</p>
-          <span class="hero-location">
-            <i class="fa-solid fa-location-dot" aria-hidden="true"></i>
-            Dhaka, Bangladesh
-          </span>
+  <main id="main">
+    <div class="wrap stage">
+      <section class="hero">
+        <h1>Software engineer, top layer to bottom.</h1>
+        <p>I'm Anik, a computer science student in Dhaka. I build full-stack and mobile products, and I fix bugs in open source tools like kitty, sway and Radix UI. I'm open to internships and software roles.</p>
+        <div class="actions">
+          <a class="button" href="#projects">See projects</a>
+          <a class="button quiet" href="cv.html?download=1">Download CV</a>
         </div>
-        <h1>Md Abu Sayum <span>Anik</span></h1>
-        <p class="hero-lede">
-          Full stack and mobile developer building fast, maintainable products with clean architecture, thoughtful UI,
-          and practical engineering discipline.
-        </p>
+        <dl>
+          <div><dt>open source PRs merged</dt><dd data-merged>17</dd></div>
+          <div><dt>project awards</dt><dd>3</dd></div>
+          <div><dt>CGPA out of 4.00</dt><dd>3.90</dd></div>
+        </dl>
+      </section>
 
-        <div class="hero-specialties" aria-label="Core specialties">
-          <span><i class="fa-solid fa-code" aria-hidden="true"></i> Full Stack</span>
-          <span><i class="fa-solid fa-brain" aria-hidden="true"></i> AI Products</span>
-          <span><i class="fa-solid fa-mobile-screen" aria-hidden="true"></i> Mobile Apps</span>
-          <span><i class="fa-solid fa-database" aria-hidden="true"></i> Data Systems</span>
-        </div>
-
-        <div class="hero-actions">
-          <a href="#projects" class="btn btn-primary">
-            <i class="fa-solid fa-layer-group" aria-hidden="true"></i>
-            View Work
-          </a>
-          <a href="mailto:mdabusayumanik123@gmail.com" class="btn btn-secondary">
-            <i class="fa-solid fa-paper-plane" aria-hidden="true"></i>
-            Email Me
-          </a>
-          <a href="cv.html?download=1" class="btn btn-ghost" target="_blank" rel="noreferrer">
-            <i class="fa-solid fa-download" aria-hidden="true"></i>
-            Download CV
-          </a>
-        </div>
-
-        <div class="hero-proof" aria-label="Portfolio highlights">
-          <div class="proof-item reveal" data-delay="1">
-            <small>Academic track</small>
-            <span data-count="3.90">3.90</span>
-            <p>Current CGPA at United International University</p>
-          </div>
-          <div class="proof-item reveal" data-delay="2">
-            <small>Build portfolio</small>
-            <span data-count="7">7+</span>
-            <p>Featured software projects across web, AI, and mobile</p>
-          </div>
-          <div class="proof-item reveal" data-delay="3">
-            <small>Recognition</small>
-            <span data-count="3">3</span>
-            <p>Major awards for software and innovation projects</p>
-          </div>
+      <div class="stack">
+        <div class="stack-in">
+          <img src="img/stack.webp" width="1217" height="1247" alt="" fetchpriority="high">
+          <canvas role="img" aria-label="3D model of a software stack: a screen running one of the projects on top of layers for services, data and tooling. Drag to turn it."></canvas>
         </div>
       </div>
 
-      <div class="hero-visual reveal">
-        <div class="portrait-panel">
-          <div class="portrait-header">
-            <div class="window-controls" aria-hidden="true">
-              <span class="dot red"></span>
-              <span class="dot yellow"></span>
-              <span class="dot green"></span>
-            </div>
-            <div class="portrait-topline">
-              <span class="status-dot"></span>
-              <span>Available for software teams</span>
-            </div>
-            <span class="portrait-code">CSE @ UIU</span>
-          </div>
-          <div class="portrait-stage">
-            <div class="portrait-frame">
-              <img src="profile.jpeg" alt="Md Abu Sayum Anik portrait">
-            </div>
-            <div class="portrait-badge portrait-badge-top">
-              <strong>3.90</strong>
-              <span>CGPA</span>
-            </div>
-            <div class="portrait-badge portrait-badge-bottom">
-              <strong>7+</strong>
-              <span>Projects</span>
-            </div>
-          </div>
-          <div class="portrait-copy">
-            <p>Current focus</p>
-            <h2>Shipping product-grade AI, health, and safety platforms.</h2>
-            <div class="portrait-focus">
-              <span>System design</span>
-              <span>Clean UI</span>
-              <span>Reliable delivery</span>
-            </div>
-          </div>
-          <dl class="profile-signals">
-            <div>
-              <dt>Frontend</dt>
-              <dd>React, Next.js, TypeScript</dd>
-            </div>
-            <div>
-              <dt>Backend</dt>
-              <dd>Node.js, Java, PHP, PostgreSQL</dd>
-            </div>
-            <div>
-              <dt>Mobile</dt>
-              <dd>Kotlin, Android, Expo</dd>
-            </div>
-          </dl>
-        </div>
-      </div>
-    </section>
-
-    <section id="about" class="section">
-      <div class="section-heading reveal">
-        <p class="eyebrow">About</p>
-        <h2>Focused on software that feels clear, dependable, and ready for real users.</h2>
-        <p class="section-intro">
-          I combine engineering fundamentals with product taste, so the work is not only functional, but understandable,
-          maintainable, and polished.
-        </p>
-      </div>
-
-      <div class="about-grid">
-        <article class="about-panel reveal" data-delay="1">
-          <span class="panel-kicker">01 / Methodology</span>
-          <h3>How I build</h3>
-          <p>
-            I like turning complex requirements into <strong class="text-highlight">clean systems</strong>: <strong class="text-highlight">readable interfaces</strong>, <strong class="text-highlight">reliable data flow</strong>, and product journeys that make sense from the first click.
-          </p>
-          <p>
-            My work spans <strong class="text-highlight">frontend development</strong>, <strong class="text-highlight">backend systems</strong>, <strong class="text-highlight">mobile applications</strong>, and <strong class="text-highlight">database-driven platforms</strong>, with special interest in <strong class="text-highlight">AI-enabled tools</strong> and <strong class="text-highlight">real-world workflow products</strong>.
-          </p>
+      <section class="skills" id="skills">
+        <h2>What I work with at each layer</h2>
+        <article>
+          <h3>Interface</h3>
+          <p>Web and mobile screens that stay clear and quick on real devices.</p>
+          <ul><li>React</li><li>Next.js</li><li>TypeScript</li><li>Vue 3</li><li>Tailwind CSS</li><li>Jetpack Compose</li><li>Expo</li><li>Flutter</li></ul>
         </article>
-
-        <div class="operating-grid">
-          <article class="operating-item reveal" data-delay="1">
-            <span class="operating-num">01</span>
-            <div class="operating-content">
-              <h3>Product Clarity</h3>
-              <p>Information architecture, interaction polish, and interfaces that help users move quickly.</p>
-            </div>
-          </article>
-          <article class="operating-item reveal" data-delay="2">
-            <span class="operating-num">02</span>
-            <div class="operating-content">
-              <h3>Engineering Discipline</h3>
-              <p>Maintainable structure, stable data models, and practical delivery choices.</p>
-            </div>
-          </article>
-          <article class="operating-item reveal" data-delay="3">
-            <span class="operating-num">03</span>
-            <div class="operating-content">
-              <h3>Problem Solving</h3>
-              <p>Competitive programming discipline applied to product and systems challenges.</p>
-            </div>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section id="education" class="section">
-      <div class="section-heading reveal">
-        <p class="eyebrow">Education</p>
-        <h2>An academic foundation built on consistency, discipline, and results.</h2>
-        <p class="section-intro">
-          Each stage reflects sustained performance, strong fundamentals, and steady commitment to technical growth.
-        </p>
-      </div>
-
-      <div class="education-timeline">
-        
-        <!-- Timeline Item 1 -->
-        <div class="timeline-item reveal" data-delay="1">
-          <div class="timeline-meta">
-            <span class="edu-period">2023 - Present</span>
-          </div>
-          <div class="timeline-indicator" aria-hidden="true">
-            <div class="timeline-dot"></div>
-            <div class="timeline-line"></div>
-          </div>
-          <div class="education-card-wrapper">
-            <a href="https://www.uiu.ac.bd/" target="_blank" rel="noreferrer" class="education-card">
-              <div class="education-header">
-                <div class="edu-icon">
-                  <img src="uiu-logo.png" alt="UIU logo">
-                </div>
-                <div class="edu-title-group">
-                  <h3>United International University</h3>
-                  <h4>Bachelor of Science in Computer Science and Engineering</h4>
-                  <p class="edu-meta">Dhaka, Bangladesh</p>
-                </div>
-              </div>
-              <div class="education-body">
-                <p class="edu-grade">Current CGPA: <strong>3.90</strong> out of 4.00</p>
-                <p class="edu-note">Awarded multiple merit-based scholarships, including 100%, 50%, and 25% tuition waivers.</p>
-              </div>
-            </a>
-          </div>
-        </div>
-
-        <!-- Timeline Item 2 -->
-        <div class="timeline-item reveal" data-delay="2">
-          <div class="timeline-meta">
-            <span class="edu-period">Higher Secondary</span>
-          </div>
-          <div class="timeline-indicator" aria-hidden="true">
-            <div class="timeline-dot"></div>
-            <div class="timeline-line"></div>
-          </div>
-          <div class="education-card-wrapper">
-            <a href="https://ccpc.edu.bd/" target="_blank" rel="noreferrer" class="education-card">
-              <div class="education-header">
-                <div class="edu-icon">
-                  <img src="ccpc-logo.png" alt="CCPC logo">
-                </div>
-                <div class="edu-title-group">
-                  <h3>Chittagong Cantonment Public College</h3>
-                  <h4>Higher Secondary Certificate in Science</h4>
-                  <p class="edu-meta">Chittagong, Bangladesh</p>
-                </div>
-              </div>
-              <div class="education-body">
-                <p class="edu-grade">Grade: <strong>5.00</strong> out of 5.00</p>
-                <p class="edu-note">Developed a strong foundation in mathematics and science before moving into software and engineering.</p>
-              </div>
-            </a>
-          </div>
-        </div>
-
-        <!-- Timeline Item 3 -->
-        <div class="timeline-item reveal" data-delay="3">
-          <div class="timeline-meta">
-            <span class="edu-period">Secondary</span>
-          </div>
-          <div class="timeline-indicator" aria-hidden="true">
-            <div class="timeline-dot"></div>
-            <div class="timeline-line"></div>
-          </div>
-          <div class="education-card-wrapper">
-            <a href="https://acps.edu.bd/" target="_blank" rel="noreferrer" class="education-card">
-              <div class="education-header">
-                <div class="edu-icon">
-                  <img src="acps-logo.png" alt="ACPS logo">
-                </div>
-                <div class="edu-title-group">
-                  <h3>Adamjee Cantonment Public School</h3>
-                  <h4>Secondary School Certificate in Science</h4>
-                  <p class="edu-meta">Dhaka Cantonment, Dhaka, Bangladesh</p>
-                </div>
-              </div>
-              <div class="education-body">
-                <p class="edu-grade">Grade: <strong>5.00</strong> out of 5.00</p>
-                <p class="edu-note">Built the academic discipline that continues to support my technical growth.</p>
-              </div>
-            </a>
-          </div>
-        </div>
-
-      </div>
-    </section>
-
-    <section id="skills" class="section">
-      <div class="section-heading reveal">
-        <p class="eyebrow">Skills</p>
-        <h2>A practical skill set across frontend, backend, mobile, data, and product delivery.</h2>
-        <p class="section-intro">
-          My work spans interface development, backend implementation, mobile app development, and the data systems
-          that support reliable software.
-        </p>
-      </div>
-
-      <div class="capability-grid">
-        <article class="capability-card reveal" data-delay="1">
-          <div class="capability-icon"><i class="fab fa-react" aria-hidden="true"></i></div>
-          <h3>Frontend Development</h3>
-          <p>Responsive, accessible interfaces with clear structure and user-focused interaction design.</p>
-          <div class="chip-row">
-            <span>React</span>
-            <span>Next.js</span>
-            <span>JavaScript</span>
-            <span>HTML5</span>
-            <span>CSS3</span>
-          </div>
+        <article>
+          <h3>Services</h3>
+          <p>APIs, background work and live updates behind the screen.</p>
+          <ul><li>Node.js</li><li>Express</li><li>FastAPI</li><li>Spring Boot</li><li>Laravel</li><li>WebSockets</li></ul>
         </article>
-
-        <article class="capability-card reveal" data-delay="2">
-          <div class="capability-icon"><i class="fas fa-server" aria-hidden="true"></i></div>
-          <h3>Backend Engineering</h3>
-          <p>Application logic and backend workflows that support robust, maintainable web products.</p>
-          <div class="chip-row">
-            <span>Node.js</span>
-            <span>PHP</span>
-            <span>Java</span>
-            <span>C++</span>
-            <span>Python</span>
-          </div>
+        <article>
+          <h3>Data and AI</h3>
+          <p>Storage, search and models, with access rules kept in the database.</p>
+          <ul><li>PostgreSQL</li><li>MySQL</li><li>Redis</li><li>Supabase</li><li>Firebase</li><li>Milvus</li><li>PyTorch</li></ul>
         </article>
-
-        <article class="capability-card reveal" data-delay="3">
-          <div class="capability-icon"><i class="fas fa-mobile-alt" aria-hidden="true"></i></div>
-          <h3>Mobile Development</h3>
-          <p>Native and cross-platform apps with clean UI, practical data handling, and smooth workflows.</p>
-          <div class="chip-row">
-            <span>Kotlin</span>
-            <span>Android</span>
-            <span>Jetpack Compose</span>
-            <span>XML Layouts</span>
-            <span>Expo</span>
-          </div>
+        <article>
+          <h3>Tooling</h3>
+          <p>The base that keeps everything above it tested and shippable.</p>
+          <ul><li>Git</li><li>Docker</li><li>GitHub Actions</li><li>Cloudflare Workers</li><li>Jest</li><li>Vitest</li><li>Pytest</li></ul>
         </article>
+      </section>
 
-        <article class="capability-card reveal" data-delay="4">
-          <div class="capability-icon"><i class="fas fa-database" aria-hidden="true"></i></div>
-          <h3>Data and Platform Services</h3>
-          <p>Databases and connected services that improve reliability, data flow, and operational clarity.</p>
-          <div class="chip-row">
-            <span>MySQL</span>
-            <span>PostgreSQL</span>
-            <span>Firebase</span>
-            <span>Real-Time Data</span>
-            <span>API Design</span>
-          </div>
-        </article>
-
-        <article class="capability-card reveal" data-delay="5">
-          <div class="capability-icon"><i class="fas fa-lightbulb" aria-hidden="true"></i></div>
-          <h3>Product and Delivery</h3>
-          <p>Engineering discipline with design judgment to ship software that feels credible and complete.</p>
-          <div class="chip-row">
-            <span>Architecture</span>
-            <span>Usability</span>
-            <span>Problem Solving</span>
-            <span>Execution</span>
-          </div>
-        </article>
-      </div>
-    </section>
-
-    <section id="achievements" class="section">
-      <div class="section-heading reveal">
-        <p class="eyebrow">Achievements</p>
-        <h2>Recognition earned through execution, discipline, and product quality.</h2>
-        <p class="section-intro">
-          These achievements reflect technical capability and the ability to turn ideas into well-executed project work.
-        </p>
-      </div>
-
-      <div class="achievement-grid">
-        <article class="achievement-card reveal" data-delay="1">
-          <div class="achievement-media">
-            <span class="card-label">Champion</span>
-            <img src="achievement-btg.jpg" alt="Beyond The Galaxy award">
-          </div>
-          <div class="achievement-content">
-            <h3>Beyond The Galaxy</h3>
-            <p>
-              Earned the champion title in the AOOP course project showcase for a JavaFX-based game recognized for
-              strong architecture, product polish, and overall execution.
-            </p>
-            <div class="chip-row">
-              <span>Game Development</span>
-              <span>JavaFX</span>
-              <span>Fall 24</span>
-            </div>
-          </div>
-        </article>
-
-        <article class="achievement-card reveal" data-delay="2">
-          <div class="achievement-media">
-            <span class="card-label">1st Runner Up</span>
-            <img src="achievement-brainwave.jpg" alt="Brainwave Microcontroller award">
-          </div>
-          <div class="achievement-content">
-            <h3>Brainwave Microcontroller Project</h3>
-            <p>
-              Received 1st Runner Up for an innovative electronics project that used brainwave-based interaction to
-              control interfaces through interpreted signal input.
-            </p>
-            <div class="chip-row">
-              <span>Innovation</span>
-              <span>Hardware + Software</span>
-              <span>Spring 25</span>
-            </div>
-          </div>
-        </article>
-
-        <article class="achievement-card reveal" data-delay="3">
-          <div class="achievement-media">
-            <span class="card-label">1st Runner Up</span>
-            <img src="achievement-genonexus.jpg" alt="GenoNexus project award">
-          </div>
-          <div class="achievement-content">
+      <section class="projects" id="projects">
+        <h2>Projects I have built</h2>
+        <p class="lead">Alone or with a team, from genomics to a space game.</p>
+        <article class="project">
+          <div class="shot"><img src="img/screen.webp" width="1008" height="567" alt="GenoNexus landing page with its genomics signal board" loading="lazy"></div>
+          <div>
             <h3>GenoNexus</h3>
-            <p>
-              Awarded 1st Runner Up in the CSE project showcase for a comprehensive genomics and diagnostics platform featuring a secure three-portal ecosystem, AI analysis pipeline, and 3D WebGL chromosome map.
-            </p>
-            <div class="chip-row">
-              <span>Genomics</span>
-              <span>AI + Full Stack</span>
-              <span>Spring 26</span>
-            </div>
+            <p>A genomics and diagnostics platform with separate portals for researchers, clinicians and patients. I led the team and built the analysis pipeline: sequence alignment, variant classification, a 3D chromosome viewer and outbreak prediction. 1st Runner Up at the UIU CSE project showcase.</p>
+            <p class="tech">Next.js, TypeScript, FastAPI, scikit-learn, PostgreSQL, Redis</p>
+            <div class="links"><a href="https://github.com/Anik-tB/GENO_NEXUS">Source code<span class="vh"> for GenoNexus</span></a><a href="https://youtu.be/xAJA6PNAf9w">Watch demo<span class="vh"> of GenoNexus</span></a></div>
           </div>
         </article>
-      </div>
-    </section>
-
-    <section id="projects" class="section">
-      <div class="section-heading reveal">
-        <p class="eyebrow">Projects</p>
-        <h2>Selected projects that show product thinking and technical execution.</h2>
-        <p class="section-intro">
-          Each project addresses a concrete problem while demonstrating technical depth, product direction, and
-          implementation quality.
-        </p>
-      </div>
-
-      <div class="project-toolbar reveal" aria-label="Project filters">
-        <button class="filter-btn active" type="button" data-filter="all">All</button>
-        <button class="filter-btn" type="button" data-filter="ai">AI</button>
-        <button class="filter-btn" type="button" data-filter="health">Health</button>
-        <button class="filter-btn" type="button" data-filter="mobile">Mobile</button>
-        <button class="filter-btn" type="button" data-filter="systems">Systems</button>
-        <button class="filter-btn" type="button" data-filter="game">Game</button>
-      </div>
-
-      <div class="project-grid">
-        <article class="project-card featured-project reveal" data-category="ai health systems" data-delay="1">
-          <div class="project-copy">
-            <span class="project-tag">Featured Project</span>
-            <h3>GenoNexus</h3>
-            <p>
-              An enterprise-grade genomics and diagnostics ecosystem bridging clinical research, labs, and patients with
-              a three-portal architecture, AI sequence alignment, pharmacogenomics mapping, 3D chromosome browsing, and
-              ML-based outbreak prediction.
-            </p>
-            <div class="project-meta">
-              <span>3 portals</span>
-              <span>Bioinformatics pipeline</span>
-              <span>ML prediction</span>
-            </div>
-            <div class="chip-row">
-              <span>Next.js</span>
-              <span>React</span>
-              <span>TypeScript</span>
-              <span>FastAPI</span>
-              <span>Python ML</span>
-              <span>PostgreSQL</span>
-              <span>Firebase</span>
-            </div>
-            <div class="project-links">
-              <a href="https://github.com/Anik-tB/GENO_NEXUS" target="_blank" rel="noreferrer">
-                <i class="fab fa-github" aria-hidden="true"></i>
-                Source Code
-              </a>
-            </div>
-          </div>
-          <div class="project-media">
-            <img src="genonexus-dashboard.png" alt="GenoNexus dashboard showing genomics and diagnostics analytics">
-          </div>
-        </article>
-
-        <article class="project-card featured-project reveal" data-category="health mobile systems" data-delay="2">
-          <div class="project-copy">
-            <span class="project-tag">Featured Project</span>
+        <article class="project">
+          <div class="shot"><img src="img/medivault.webp" width="1024" height="477" alt="MediVault staff sign-in and dispensary management page" loading="lazy"></div>
+          <div>
             <h3>MediVault</h3>
-            <p>
-              A complete dispensary workflow system with an Expo-powered patient app, React/Vite staff dashboard,
-              prescription upload flow, inventory management, and an Express/PostgreSQL backend API.
-            </p>
-            <div class="project-meta">
-              <span>Mobile app</span>
-              <span>Admin dashboard</span>
-              <span>Backend API</span>
-            </div>
-            <div class="chip-row">
-              <span>React Native</span>
-              <span>Expo</span>
-              <span>Express</span>
-              <span>React</span>
-              <span>PostgreSQL</span>
-              <span>Firebase Auth</span>
-            </div>
-            <div class="project-links">
-              <a href="https://github.com/Anik-tB/MediVault" target="_blank" rel="noreferrer">
-                <i class="fab fa-github" aria-hidden="true"></i>
-                Source Code
-              </a>
-            </div>
-          </div>
-          <div class="project-media">
-            <img src="medivault-dashboard.png" alt="MediVault mobile app and staff admin web dashboard">
+            <p>Pharmacy pickup for patients and staff. Patients search medicine, upload prescriptions and reserve orders in the app. Staff approve them and manage stock from a web dashboard. Built by a team of two.</p>
+            <p class="tech">Expo, React, Express, PostgreSQL, Firebase Auth</p>
+            <div class="links"><a href="https://github.com/Anik-tB/MediVault">Source code<span class="vh"> for MediVault</span></a></div>
           </div>
         </article>
-
-        <article class="project-card featured-project reveal" data-category="ai systems" data-delay="3">
-          <div class="project-copy">
-            <span class="project-tag">Featured Project</span>
+        <article class="project">
+          <div class="shot"><img src="img/personalgpt.webp" width="1024" height="543" alt="PersonalGPT IDE with file explorer, editor and agent chat" loading="lazy"></div>
+          <div>
             <h3>PersonalGPT IDE</h3>
-            <p>
-              A self-hosted, browser-based AI coding workspace combining Monaco Editor, a Cursor-like interface,
-              terminal execution, workspace inspection, file editing, and interactive diff review.
-            </p>
-            <div class="project-meta">
-              <span>LLM agent loop</span>
-              <span>File operations</span>
-              <span>Diff review</span>
-            </div>
-            <div class="chip-row">
-              <span>Next.js</span>
-              <span>React</span>
-              <span>Monaco Editor</span>
-              <span>TypeScript</span>
-              <span>Node.js Terminal</span>
-            </div>
-            <div class="project-links">
-              <a href="https://github.com/Anik-tB/PersonalGPT-IDE" target="_blank" rel="noreferrer">
-                <i class="fab fa-github" aria-hidden="true"></i>
-                Source Code
-              </a>
-            </div>
-          </div>
-          <div class="project-media">
-            <img src="personalgpt-dashboard.png" alt="PersonalGPT IDE code workspace and AI agent chat">
+            <p>A self-hosted coding workspace in the browser. An agent reads, writes and searches the project files, and every change goes through a diff review.</p>
+            <p class="tech">Next.js, React, TypeScript, Monaco, Node.js</p>
+            <div class="links"><a href="https://github.com/Anik-tB/PersonalGPT-IDE">Source code<span class="vh"> for PersonalGPT IDE</span></a></div>
           </div>
         </article>
-
-        <article class="project-card featured-project reveal" data-category="ai systems" data-delay="4">
-          <div class="project-copy">
-            <span class="project-tag">Featured Project</span>
+        <article class="project">
+          <div class="shot"><img src="img/anikai.webp" width="1024" height="575" alt="Anik AI admin overview with usage metrics" loading="lazy"></div>
+          <div>
             <h3>Anik AI</h3>
-            <p>
-              A self-hosted enterprise AI agent platform built on Spring Boot and Spring AI with composable workflows,
-              long-term memory, vector RAG knowledge bases, resource uploads, and a Vue admin dashboard.
-            </p>
-            <div class="project-meta">
-              <span>Agent workflows</span>
-              <span>Vector RAG</span>
-              <span>Admin console</span>
-            </div>
-            <div class="chip-row">
-              <span>Spring Boot</span>
-              <span>Spring AI</span>
-              <span>Java</span>
-              <span>Vue 3</span>
-              <span>MyBatis-Plus</span>
-              <span>H2 Database</span>
-            </div>
-            <div class="project-links">
-              <a href="https://github.com/Anik-tB/anik-ai" target="_blank" rel="noreferrer">
-                <i class="fab fa-github" aria-hidden="true"></i>
-                Source Code
-              </a>
-            </div>
-          </div>
-          <div class="project-media">
-            <img src="anikai-dashboard.png" alt="Anik AI agent platform dashboard and workflow editor">
+            <p>A self-hosted platform for LLM agents, with agent orchestration, a vector RAG knowledge base, long-term memory and an admin console.</p>
+            <p class="tech">Java, Spring Boot, Spring AI, Milvus, Vue 3</p>
+            <div class="links"><a href="https://github.com/Anik-tB/anik-ai">Source code<span class="vh"> for Anik AI</span></a></div>
           </div>
         </article>
-
-        <article class="project-card featured-project reveal" data-category="systems" data-delay="5">
-          <div class="project-copy">
-            <span class="project-tag">Featured Project</span>
-            <h3>Safe Space</h3>
-            <p>
-              A safety-focused platform designed to support women and communities through incident reporting, emergency
-              workflows, real-time alerts, and community support.
-            </p>
-            <div class="project-meta">
-              <span>Incident reports</span>
-              <span>Emergency flow</span>
-              <span>Alerts</span>
-            </div>
-            <div class="chip-row">
-              <span>PHP</span>
-              <span>MySQL</span>
-              <span>JavaScript</span>
-              <span>Community Safety</span>
-            </div>
-            <div class="project-links">
-              <a href="https://github.com/Anik-tB/space-login" target="_blank" rel="noreferrer">
-                <i class="fab fa-github" aria-hidden="true"></i>
-                Source Code
-              </a>
-              <a href="https://youtu.be/4q2guKDmXN0" target="_blank" rel="noreferrer">
-                <i class="fab fa-youtube" aria-hidden="true"></i>
-                Watch Demo
-              </a>
-            </div>
-          </div>
-          <div class="project-media">
-            <img src="safespace-dashboard.png"
-              alt="Safe Space dashboard showing reports, alerts, and community safety features">
+        <article class="project">
+          <div class="shot"><img src="img/safespace.webp" width="1400" height="875" alt="SafeSpace dashboard with reports, alerts and safe spaces" loading="lazy"></div>
+          <div>
+            <h3>SafeSpace</h3>
+            <p>A public-safety platform for women and communities: incident reports, live alerts, safety-zone maps and an emergency flow.</p>
+            <p class="tech">PHP, MySQL, Node.js, Leaflet, Firebase</p>
+            <div class="links"><a href="https://github.com/Anik-tB/space-login">Source code<span class="vh"> for SafeSpace</span></a><a href="https://youtu.be/4q2guKDmXN0">Watch demo<span class="vh"> of SafeSpace</span></a></div>
           </div>
         </article>
-
-        <article class="project-card reveal" data-category="game" data-delay="6">
-          <div class="project-media">
-            <img src="beyondthegalaxy.png" alt="Beyond The Galaxy project">
-          </div>
-          <div class="project-copy">
-            <span class="project-tag">Game Project</span>
+        <article class="project">
+          <div class="shot"><img src="img/beyond-the-galaxy.webp" width="895" height="610" alt="Title screen of the space RPG Beyond The Galaxy" loading="lazy"></div>
+          <div>
             <h3>Beyond The Galaxy</h3>
-            <p>
-              A JavaFX-based role-playing game featuring multiple modes, PvP combat, progression systems, and an
-              in-game marketplace.
-            </p>
-            <div class="chip-row">
-              <span>Java</span>
-              <span>JavaFX</span>
-              <span>RPG</span>
-            </div>
-            <div class="project-links">
-              <a href="https://github.com/Anik-tB/FinalBTG" target="_blank" rel="noreferrer">
-                <i class="fab fa-github" aria-hidden="true"></i>
-                Source Code
-              </a>
-              <a href="https://youtu.be/hDRxOb0d7O4" target="_blank" rel="noreferrer">
-                <i class="fab fa-youtube" aria-hidden="true"></i>
-                Watch Demo
-              </a>
-            </div>
+            <p>A space RPG with several game modes, multiplayer PvP, character progression and an in-game marketplace. Champion of the AOOP course showcase.</p>
+            <p class="tech">Java, JavaFX, FXGL</p>
+            <div class="links"><a href="https://github.com/Anik-tB/FinalBTG">Source code<span class="vh"> for Beyond The Galaxy</span></a><a href="https://youtu.be/hDRxOb0d7O4">Watch demo<span class="vh"> of Beyond The Galaxy</span></a></div>
           </div>
         </article>
+        <article class="project">
+          <div class="shot"><img src="img/iiswps.webp" width="1224" height="610" alt="IISWPS safety command center with sensor gauges" loading="lazy"></div>
+          <div>
+            <h3>IISWPS</h3>
+            <p>Industrial safety monitoring. Live sensor dashboards sit beside machine-learning models that estimate risk and predict accidents.</p>
+            <p class="tech">FastAPI, scikit-learn, React, TypeScript</p>
+            <div class="links"><a href="https://github.com/Anik-tB/IISWPS-main">Source code<span class="vh"> for IISWPS</span></a><a href="https://youtu.be/avzAtd8szAU">Watch demo<span class="vh"> of IISWPS</span></a></div>
+          </div>
+        </article>
+      </section>
+    </div>
 
-        <article class="project-card reveal" data-category="ai systems" data-delay="7">
-          <div class="project-media">
-            <img src="iiswps-dashboard.png"
-              alt="IISWPS Safety Command Center dashboard with real-time monitoring and analytics">
-          </div>
-          <div class="project-copy">
-            <span class="project-tag">Systems Project</span>
-            <h3>Intelligent Industrial Safety & Workflow Prediction System</h3>
-            <p>
-              A full stack monitoring platform that combines real-time data, workflow analysis, and predictive
-              intelligence to improve industrial safety and operations.
-            </p>
-            <div class="chip-row">
-              <span>AI / ML</span>
-              <span>Full Stack</span>
-              <span>Real-Time</span>
-            </div>
-            <div class="project-links">
-              <a href="https://github.com/Anik-tB/IISWPS" target="_blank" rel="noreferrer">
-                <i class="fab fa-github" aria-hidden="true"></i>
-                Source Code
-              </a>
-              <a href="https://youtu.be/avzAtd8szAU" target="_blank" rel="noreferrer">
-                <i class="fab fa-youtube" aria-hidden="true"></i>
-                Watch Demo
-              </a>
-            </div>
-          </div>
-        </article>
+    <section class="band also">
+      <div class="wrap">
+        <div class="more">
+          <h2>Also worth a look</h2>
+          <ul class="rows">
+            <li><h3>NoteTaker</h3><div><p>A handwriting and PDF app for Android tablets, built with Kotlin and Jetpack Ink, plus a live web whiteboard that syncs through Supabase.</p><div class="links"><a href="https://notetaker-live.ote-aker.workers.dev">Open the whiteboard</a></div></div></li>
+            <li><h3>Zoddy</h3><div><p>A multi-tenant e-commerce system in Laravel and React. As a core collaborator I built the shopper PWA, the visual email editor and merchant onboarding. The code is private.</p></div></li>
+            <li><h3>AI Black Box Debugger</h3><div><p>Catches Python and Node.js crashes, removes secrets, groups duplicates and uses static analysis and git blame to explain the root cause.</p><div class="links"><a href="https://github.com/Anik-tB/Ai_Blackbox">Source code</a></div></div></li>
+            <li><h3>Cross-lingual refusal directions</h3><div><p>A research collaboration on LLM safety that tests whether refusal behaviour carries over between English and Bangla.</p><div class="links"><a href="https://github.com/sadmaaansakib/cross-lingual-refusal">Source code</a></div></div></li>
+          </ul>
+        </div>
       </div>
     </section>
 
-    <section id="contact" class="section contact-section">
-      <div class="contact-card reveal">
-        <div class="contact-copy">
-          <p class="eyebrow">Contact</p>
-          <h2>Open to internships, software teams, and meaningful collaboration.</h2>
-          <p>
-            If you are building a <strong class="text-highlight">serious product</strong> and need a developer who values <strong class="text-highlight">clarity</strong>, <strong class="text-highlight">execution</strong>, and <strong class="text-highlight">quality</strong>, I would be glad to connect.
-          </p>
-        </div>
-
-        <div class="contact-actions">
-          <a href="mailto:mdabusayumanik123@gmail.com" class="btn btn-primary">
-            <i class="fa-solid fa-envelope" aria-hidden="true"></i>
-            Send Email
-          </a>
-          <a href="cv.html?download=1" class="btn btn-secondary" target="_blank" rel="noreferrer">
-            <i class="fa-solid fa-file-arrow-down" aria-hidden="true"></i>
-            Download CV
-          </a>
-          <div class="contact-links">
-            <a href="https://www.linkedin.com/in/md-abu-sayum-anik-2a431b295?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app"
-              target="_blank" rel="noreferrer" aria-label="LinkedIn">
-              <i class="fab fa-linkedin-in" aria-hidden="true"></i>
-            </a>
-            <a href="https://github.com/Anik-tB/" target="_blank" rel="noreferrer" aria-label="GitHub">
-              <i class="fab fa-github" aria-hidden="true"></i>
-            </a>
-            <a href="https://codeforces.com/profile/aDistraction-null" target="_blank" rel="noreferrer"
-              aria-label="Codeforces">
-              <i class="fas fa-code" aria-hidden="true"></i>
-            </a>
-            <a href="https://www.facebook.com/share/1CD6nUzrwJ/" target="_blank" rel="noreferrer" aria-label="Facebook">
-              <i class="fab fa-facebook-f" aria-hidden="true"></i>
-            </a>
+    <section class="oss night band" id="open-source">
+      <div class="wrap">
+        <div class="oss-top">
+          <div>
+            <h2>Bugs I fixed in tools people use every day</h2>
+            <p class="lead">I read unfamiliar code, find the cause, and send a small fix. Every fix listed here was reviewed and merged by the maintainers.</p>
           </div>
+          <p class="count"><span data-merged>17</span><small>pull requests merged</small></p>
         </div>
+        <article class="fix">
+          <div>
+            <h3>Backspace was deleting half a letter</h3>
+            <p>In kitty's history search, pressing Backspace after “é” removed one byte. That letter takes two, so the search was left with a broken character and found nothing.</p>
+            <p>My fix steps back over whole characters, so accents, Chinese and Japanese text and emoji all delete cleanly. A test now covers each of them.</p>
+            <div class="links"><a href="https://github.com/kovidgoyal/kitty/pull/11236">Read the pull request</a></div>
+          </div>
+          <div>
+            <dl class="bytes">
+              <div><dt>Before</dt><dd><b>n</b><b>C3</b><b class="cut">A9</b><span>leaves “n” and a broken character</span></dd></div>
+              <div><dt>After</dt><dd><b>n</b><b class="cut wide">é</b><span>leaves “n”, and the search works</span></dd></div>
+            </dl>
+            <pre tabindex="0" aria-label="Code change in history.go"><code><del>- l := len(self.history_search.query)</del>
+<del>- nl := max(0, l-int(num))</del>
+<del>- self.history_search.query = self.history_search.query[:nl]</del>
+<ins>+ query := self.history_search.query</ins>
+<ins>+ num_removed := uint(0)</ins>
+<ins>+ for ci := wcswidth.NewCellIterator(query).GotoEnd();</ins>
+<ins>+     num_removed &lt; num &amp;&amp; ci.Backward(); num_removed++ {</ins>
+<ins>+     query = query[:len(query)-len(ci.Current())]</ins>
+<ins>+ }</ins>
+<ins>+ self.history_search.query = query</ins></code></pre>
+          </div>
+        </article>
+        <ul class="rows">
+          <li>
+            <h3>kitty<span>GPU terminal emulator</span></h3>
+            <ul>
+              <li><a href="https://github.com/kovidgoyal/kitty/pull/11235">Fix crashes in small windows in the unicode input kitten</a></li>
+              <li><a href="https://github.com/kovidgoyal/kitty/pull/11236">Fix backspace in history search with non-ASCII text</a></li>
+              <li><a href="https://github.com/kovidgoyal/kitty/pull/11238">Fix favorites with a tab after the hex code being ignored</a></li>
+              <li><a href="https://github.com/kovidgoyal/kitty/pull/11239">Report errors when saving the chosen theme</a></li>
+              <li><a href="https://github.com/kovidgoyal/kitty/pull/11240">Fix page down sometimes jumping to the start of the list</a></li>
+            </ul>
+          </li>
+          <li>
+            <h3>sway<span>Wayland compositor</span></h3>
+            <ul>
+              <li><a href="https://github.com/swaywm/sway/pull/9554">Fix a busy loop when the status command ends</a></li>
+              <li><a href="https://github.com/swaywm/sway/pull/9556">Run dismiss button actions in a terminal</a></li>
+              <li><a href="https://github.com/swaywm/sway/pull/9558">Exit when processing the tray&#x27;s D-Bus connection fails</a></li>
+            </ul>
+          </li>
+          <li>
+            <h3>fastfetch<span>System information tool</span></h3>
+            <ul>
+              <li><a href="https://github.com/fastfetch-cli/fastfetch/pull/2879">Fix ZFS datasets hidden by a pool with a similar name</a></li>
+              <li><a href="https://github.com/fastfetch-cli/fastfetch/pull/2880">Detect removable drives without partitions</a></li>
+              <li><a href="https://github.com/fastfetch-cli/fastfetch/pull/2886">Validate width options</a></li>
+            </ul>
+          </li>
+          <li>
+            <h3>Radix UI<span>React component primitives</span></h3>
+            <ul>
+              <li><a href="https://github.com/radix-ui/primitives/pull/4441">Keep read-only one-time-code values from changing</a></li>
+              <li><a href="https://github.com/radix-ui/primitives/pull/4446">Keep the value when nothing in the pasted text is valid</a></li>
+            </ul>
+          </li>
+          <li>
+            <h3>go-github<span>Go client for the GitHub API, by Google</span></h3>
+            <ul>
+              <li><a href="https://github.com/google/go-github/pull/4883">Decode the body of 202 Accepted responses</a></li>
+            </ul>
+          </li>
+          <li>
+            <h3>React Hook Form<span>Form library for React</span></h3>
+            <ul>
+              <li><a href="https://github.com/react-hook-form/react-hook-form/pull/14231">Show the field array root error in the devtools</a></li>
+            </ul>
+          </li>
+          <li>
+            <h3>Memos<span>Self-hosted notes</span></h3>
+            <ul>
+              <li><a href="https://github.com/usememos/memos/pull/6904">Keep embedded CSS and scripts out of link previews</a></li>
+            </ul>
+          </li>
+          <li>
+            <h3>rofi<span>Application launcher</span></h3>
+            <ul>
+              <li><a href="https://github.com/davatorium/rofi/pull/2382">Fix deleting entries from the SSH history</a></li>
+            </ul>
+          </li>
+        </ul>
+        <a class="button quiet all" href="https://github.com/search?q=author%3AAnik-tB+type%3Apr+-user%3AAnik-tB&amp;type=pullrequests">All pull requests on GitHub</a>
+      </div>
+    </section>
+
+    <section class="awards band" id="awards">
+      <div class="wrap">
+        <h2>Awards</h2>
+        <div class="grid">
+          <article>
+            <img src="img/award-btg.webp" width="900" height="675" alt="Prize giving ceremony on stage at the project show" loading="lazy">
+            <h3>Beyond The Galaxy</h3>
+            <p class="place">Champion, Fall 2024</p>
+            <p>AOOP course project showcase, for a JavaFX space RPG.</p>
+          </article>
+          <article>
+            <img src="img/award-brainwave.webp" width="900" height="675" alt="Award winners holding trophies at the CSE project show" loading="lazy">
+            <h3>Brainwave</h3>
+            <p class="place">1st Runner Up, Spring 2025</p>
+            <p>A microcontroller project that controls interfaces with brainwave signals.</p>
+          </article>
+          <article>
+            <img src="img/award-genonexus.webp" width="900" height="677" alt="The GenoNexus team of three holding their trophies" loading="lazy">
+            <h3>GenoNexus</h3>
+            <p class="place">1st Runner Up, Spring 2026</p>
+            <p>CSE project showcase, for the genomics and diagnostics platform.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="band" id="about">
+      <div class="wrap about">
+        <img src="img/portrait.webp" width="800" height="960" alt="Portrait of Md Abu Sayum Anik" loading="lazy">
+        <div>
+          <h2>About me</h2>
+          <p class="lead">I like turning complicated requirements into systems that are easy to read and easy to use. Competitive programming taught me to be careful with edge cases, and open source keeps me honest about code quality.</p>
+          <ul class="rows">
+            <li><span>Summer 2026</span><div><h3>Undergraduate Teaching Assistant, UIU</h3><p>Ran programming lab sessions, reviewed code and mentored students in the CSE department.</p></div></li>
+            <li><span>2023 to present</span><div><h3>BSc in Computer Science and Engineering</h3><p>United International University, Dhaka. CGPA 3.90 out of 4.00, with merit scholarships of 100%, 50% and 25%.</p></div></li>
+            <li><span>Higher Secondary</span><div><h3>Chittagong Cantonment Public College</h3><p>Science, GPA 5.00 out of 5.00.</p></div></li>
+            <li><span>Secondary</span><div><h3>Adamjee Cantonment Public School</h3><p>Science, GPA 5.00 out of 5.00.</p></div></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact band" id="contact">
+      <div class="wrap">
+        <h2>Let's work together</h2>
+        <p>I'm open to internships, software roles and collaboration. Email is the fastest way to reach me.</p>
+        <a class="mail" href="mailto:mdabusayumanik123@gmail.com">mdabusayumanik123@gmail.com</a>
+        <div class="actions">
+          <a class="button" href="cv.html?download=1">Download CV</a>
+          <a class="button quiet" href="https://www.linkedin.com/in/md-abu-sayum-anik-2a431b295/">LinkedIn</a>
+        </div>
+        <footer>
+          <span>© 2026 Md Abu Sayum Anik</span>
+          <a href="https://github.com/Anik-tB">GitHub</a>
+          <a href="https://codeforces.com/profile/aDistraction-null">Codeforces</a>
+          <a href="https://www.facebook.com/share/1CD6nUzrwJ/">Facebook</a>
+        </footer>
       </div>
     </section>
   </main>
-
-  <footer class="site-footer">
-    <p>&copy; 2026 Md Abu Sayum Anik. All rights reserved.</p>
-  </footer>
-
-  <script src="script.js"></script>
 </body>
-
 </html>
