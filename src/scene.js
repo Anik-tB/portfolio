@@ -255,7 +255,7 @@ export async function start(canvas, screenUrls, getState) {
     });
     // Fit the model to the canvas, whatever its shape
     const aspect = width / height, half = Math.tan(MathUtils.degToRad(13));
-    const distance = Math.max(Math.max(2.6, 1.03 + 1.6 * aspect) / (half * aspect), lerp(2, 2.6, open) / half) + lerp(2.2, aspect > 1.3 ? 2.2 : 1.1, show);
+    const distance = Math.max(2.6 / (half * aspect), lerp(2, 2.6, open) / half) + lerp(2.2, 1.1, show);
     direction.set(0, lerp(0.7, 1.75, show) + tilt, 1).normalize();
     camera.position.copy(direction).multiplyScalar(distance);
     const aimAt = lerp(topY / 2, topY * 0.75, show);
@@ -279,6 +279,8 @@ export async function start(canvas, screenUrls, getState) {
     if (!width || !height) return;
     renderer.setPixelRatio(Math.min(devicePixelRatio, 2));
     renderer.setSize(width, height, false);
+    camera.aspect = width / height;
+    camera.updateProjectionMatrix();
     draw(0);
   }
   ready = true;

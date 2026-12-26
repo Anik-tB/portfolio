@@ -162,7 +162,9 @@ footer span { margin-right: auto; }
 }
 @media (max-width: 680px) {
   .awards .grid, .rows > li, .about .rows > li { grid-template-columns: minmax(0, 1fr); }
-  .hero dl { gap: 16px 28px; }
+  .hero dl { display: grid; grid-template-columns: 1.25fr 1fr 1fr; gap: 16px; }
+  .hero dl div { justify-content: flex-end; }
+  .hero dt { line-height: 1.35; }
   .hero dd { font-size: 32px; }
 }
 @media (prefers-reduced-motion: reduce) {
